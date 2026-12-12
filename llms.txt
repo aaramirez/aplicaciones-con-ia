@@ -1,0 +1,49 @@
+# Aplicaciones con IA
+
+> Construir productos con modelos de lenguaje nivel por nivel, de la primera llamada a la API a los agentes dentro del producto: contexto, salidas estructuradas, memoria, RAG, herramientas, MCP, aprobación humana, evaluación, observabilidad y seguridad.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/aplicaciones-con-ia/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/aplicaciones-con-ia/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/aplicaciones-con-ia/temario.md)
+
+## Parte 1 · El mapa
+
+- [01. La escalera de la IA](https://aaramirez.github.io/aplicaciones-con-ia/01-la-escalera.md)
+- [02. Probabilístico y determinista](https://aaramirez.github.io/aplicaciones-con-ia/02-probabilistico-y-determinista.md)
+
+## Parte 2 · Nivel 1: generación contextualizada
+
+- [03. Llamar a un modelo](https://aaramirez.github.io/aplicaciones-con-ia/03-llamar-a-un-modelo.md)
+- [04. Contexto e instrucciones](https://aaramirez.github.io/aplicaciones-con-ia/04-contexto-e-instrucciones.md)
+- [05. Salidas estructuradas](https://aaramirez.github.io/aplicaciones-con-ia/05-salidas-estructuradas.md)
+
+## Parte 3 · Nivel 2: interacciones personalizadas
+
+- [06. Interfaces conversacionales](https://aaramirez.github.io/aplicaciones-con-ia/06-interfaces-conversacionales.md)
+- [07. Memoria de los asistentes](https://aaramirez.github.io/aplicaciones-con-ia/07-memoria.md)
+- [08. RAG](https://aaramirez.github.io/aplicaciones-con-ia/08-rag.md)
+
+## Parte 4 · Nivel 3: automatizaciones con herramientas
+
+- [09. Herramientas](https://aaramirez.github.io/aplicaciones-con-ia/09-herramientas.md)
+- [10. MCP primero](https://aaramirez.github.io/aplicaciones-con-ia/10-mcp.md)
+- [11. Aprobaciones y mensajería](https://aaramirez.github.io/aplicaciones-con-ia/11-aprobaciones-y-mensajeria.md)
+- [12. Flujos de procesos con IA](https://aaramirez.github.io/aplicaciones-con-ia/12-flujos-de-procesos.md)
+
+## Parte 5 · Niveles 4 y 5: agentes y modelos propios
+
+- [13. Agentes en el producto](https://aaramirez.github.io/aplicaciones-con-ia/13-agentes-en-el-producto.md)
+- [14. ¿Ajustar un modelo?](https://aaramirez.github.io/aplicaciones-con-ia/14-ajustar-un-modelo.md)
+
+## Parte 6 · Calidad y operación
+
+- [15. Patrones](https://aaramirez.github.io/aplicaciones-con-ia/15-patrones.md)
+- [16. Evaluar una aplicación](https://aaramirez.github.io/aplicaciones-con-ia/16-evaluar.md)
+- [17. Observabilidad y KPIs](https://aaramirez.github.io/aplicaciones-con-ia/17-observabilidad.md)
+- [18. Seguridad](https://aaramirez.github.io/aplicaciones-con-ia/18-seguridad.md)
+- [19. Prompts de producción](https://aaramirez.github.io/aplicaciones-con-ia/19-prompts-ia-produccion.md)
+- [20. Integrar y escalar](https://aaramirez.github.io/aplicaciones-con-ia/20-integrar-y-escalar.md)
